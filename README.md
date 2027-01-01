@@ -2,6 +2,8 @@
 
 Static, mobile-first site for the fictional dark Americana project. No backend. Video plays from YouTube only.
 
+Live: https://sonny-no-cheer.vercel.app
+
 ## Local preview
 
 ```bash
