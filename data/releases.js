@@ -15,7 +15,7 @@ window.SONNY = {
     {
       src: "images/highway.webp",
       alt: "Sonny standing beside a black motorcycle on an empty prairie highway.",
-      caption: "License early. Not to get away. To get around.",
+      caption: "License came early.",
     },
     {
       src: "images/diner-counter.webp",
